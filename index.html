@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mensaje</title>
+<style>
+  body { margin: 0; font-family: sans-serif; background: #f0f0f0; }
+  .overlay {
+    position: fixed; inset: 0;
+    background: rgba(0,0,0,0.4);
+    display: flex; align-items: center; justify-content: center;
+    z-index: 10;
+  }
+  .popup {
+    background: #fff;
+    border-radius: 12px;
+    padding: 32px 40px 24px;
+    text-align: center;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.2);
+    min-width: 240px;
+  }
+  .popup p {
+    font-size: 1.3rem;
+    margin: 0 0 24px;
+  }
+  .popup button {
+    background: #007aff;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 28px;
+    font-size: 1rem;
+    cursor: pointer;
+  }
+  .popup button:hover { background: #005ecb; }
+  .hidden { display: none; }
+</style>
+</head>
+<body>
+<div class="overlay" id="overlay">
+  <div class="popup">
+    <p>mlp</p>
+    <button onclick="document.getElementById('overlay').classList.add('hidden')">Ya se</button>
+  </div>
+</div>
+</body>
+</html>
